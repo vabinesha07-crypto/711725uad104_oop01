@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T07:31:49Z",
+  "generated_at": "2026-12-17T07:39:12Z",
   "installation_id": "fddd25a1-cb86-40a1-b2e5-4b9b5061ebb9",
   "integrity_flags": [],
-  "log_head_hash": "dbebc84faaf4aad158bb25a2377f7eed39fd60e8b76fd8ebbc4ceda01b854182",
-  "log_head_seq": 34,
-  "previous_commit": "8364638248f3a05a36c2e023c24ffbed667895ae",
-  "previous_snapshot_hash": "b310e22c9fa698deea036b3c00a6f63628c8ae1d881081c1bc6f318a31a594ab",
+  "log_head_hash": "9f43fbe31e12e2c0df2f605182ccbe8c75cffb8de9fd20d31416dd7d0ffc0934",
+  "log_head_seq": 47,
+  "previous_commit": "42c38424aab5ff043edf30faa4998afa293f1147",
+  "previous_snapshot_hash": "5f496ce50771388629cabb003f3ab3cb587dfc32e2e36a355a906bb512985886",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "10312160-36de-47b3-be1a-6f7e042ca727",
+  "snapshot_id": "b4258312-928d-4652-8224-1f553879a40b",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-17T07:23:41Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T07:32:03Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -211,7 +215,7 @@
           },
           {
             "activity_id": "m2-fix-shared-list",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -238,7 +242,7 @@
           },
           {
             "activity_id": "m2-predict-class-attr",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -247,7 +251,7 @@
           },
           {
             "activity_id": "m2-predict-mangling",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -283,7 +287,7 @@
           },
           {
             "activity_id": "m2-underscore",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -293,7 +297,10 @@
         ],
         "activities_passed": 11,
         "activities_total": 14,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 8000
+        },
         "module_id": "m2-encapsulation"
       },
       {
@@ -701,7 +708,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 159
+    "xp_total": 161
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
