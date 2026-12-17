@@ -1,6 +1,8 @@
 from book import Book
 from ebook import EBook
+from errors import LibraryError
 from library import Library
+from member import Member
 
 library = Library("Campus Library")
 
@@ -8,14 +10,21 @@ library.add(Book("Fluent Python", "Luciano Ramalho", 2))
 library.add(Book.from_line("Automate the Boring Stuff;Al Sweigart;1"))
 library.add(EBook("Python Tricks", "Dan Bader", 5))
 
-print(len(library))
+asha = Member("Asha", 2)
 
-print("Fluent Python" in library)
-print("Dune" in library)
+wanted = [
+    "Automate the Boring Stuff",
+    "Automate the Boring Stuff",
+    "Python Tricks",
+    "Fluent Python",
+    "Dune"
+]
 
-for item in library:
-    print(item)
+for title in wanted:
+    try:
+        loan = library.lend(title, asha)
+        print("Lent:", loan)
+    except LibraryError as error:
+        print(type(error).__name__ + ":", error)
 
-print(repr(library.find("Fluent Python")))
-
-print(Book("Emma", "Jane Austen") == Book("Emma", "Jane Austen", 3))
+print(asha.name, "has", len(asha.books), "books")
